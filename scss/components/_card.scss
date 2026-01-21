@@ -1,0 +1,19 @@
+@use '../abstracts/functions';
+@use '../abstracts/mixins' as m;
+@use '../abstracts/variables' as v;
+
+%card-skeleton {
+  border-radius: space(2);
+  background: white;
+  @include m.shadow-soft();
+}
+
+.c-card {
+  @extend %card-skeleton;
+  padding: space(3);
+
+  &__title {
+    color: v.$clr-primary;
+    margin-bottom: space(1);
+  }
+}

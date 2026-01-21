@@ -1,0 +1,5 @@
+@use '../abstracts/variables' as v;
+h2 {
+  font-weight: 700;
+  color: v.$clr-dark;
+}

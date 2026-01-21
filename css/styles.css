@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f1f5f9;
+}
+
+h2 {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.l-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: space(4);
+}
+
+.c-card {
+  border-radius: space(2);
+  background: white;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.c-card {
+  padding: space(3);
+}
+.c-card__title {
+  color: #6366f1;
+  margin-bottom: space(1);
+}
+
+.theme-dark {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+/*# sourceMappingURL=styles.css.map */
